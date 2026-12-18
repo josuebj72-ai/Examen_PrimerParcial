@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <title>Evidencias - incidencias-api</title>
+    <style>
+      @page {
+        size: A4;
+        margin: 12mm;
+      }
+      body {
+        font-family: Arial, sans-serif;
+        color: #172b4d;
+      }
+      h1 {
+        margin-bottom: 4mm;
+      }
+      .capture {
+        page-break-after: always;
+      }
+      img {
+        width: 100%;
+        border: 1px solid #ccd6e0;
+      }
+      pre {
+        background: #f4f6f8;
+        border: 1px solid #ccd6e0;
+        padding: 8px;
+        white-space: pre-wrap;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Evidencias funcionales - incidencias-api</h1>
+    <p>Pruebas realizadas el 18/12/2026 con el servidor en el puerto 3100.</p>
+
+    <section class="capture">
+      <h2>1. Listado filtrado - HTTP 200</h2>
+      <img src="file:///C:/Users/LAB3PC03/Desktop/Examen_Practico/evidencia-1-filtrado.png" alt="Listado filtrado">
+    </section>
+
+    <section class="capture">
+      <h2>2. Creación exitosa - HTTP 201</h2>
+      <img src="file:///C:/Users/LAB3PC03/Desktop/Examen_Practico/evidencia-2-creacion.png" alt="Creación exitosa">
+    </section>
+
+    <section class="capture">
+      <h2>3. Error de validación - HTTP 400</h2>
+      <img src="file:///C:/Users/LAB3PC03/Desktop/Examen_Practico/evidencia-3-validacion.png" alt="Error de validación">
+    </section>
+
+    <section class="capture">
+      <h2>4. Actualización exitosa - HTTP 200</h2>
+      <img src="file:///C:/Users/LAB3PC03/Desktop/Examen_Practico/evidencia-4-actualizacion.png" alt="Actualización exitosa">
+    </section>
+
+    <section>
+      <h2>Consola del servidor</h2>
+      <pre>[2026-12-18T14:23:10.784Z] GET /api/health
+[2026-12-18T14:23:29.699Z] GET /api/incidencias?estado=abierta
+[2026-12-18T14:23:29.938Z] POST /api/incidencias
+[2026-12-18T14:23:30.043Z] POST /api/incidencias
+[2026-12-18T14:23:30.168Z] PUT /api/incidencias/1</pre>
+    </section>
+  </body>
+</html>
