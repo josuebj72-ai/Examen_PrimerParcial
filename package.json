@@ -1,0 +1,20 @@
+{
+  "name": "incidencias-api",
+  "version": "1.0.0",
+  "description": "API REST en memoria para gestionar incidencias de soporte TI",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "supertest": "^7.1.1"
+  }
+}
